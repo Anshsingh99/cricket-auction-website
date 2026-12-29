@@ -111,4 +111,3 @@ export const initialTeams: Team[] = [
   },
   
 ]
-
