@@ -183,9 +183,7 @@ export function AuctionPage() {
                   <div className="bg-black/50 rounded-xl border border-blue-500 shadow-lg hover:scale-[1.02] transition">
                     <TeamCard team={state.teams[4]} />
                   </div>
-                  <div className="bg-black/50 rounded-xl border border-blue-500 shadow-lg hover:scale-[1.02] transition">
-                    <TeamCard team={state.teams[5]} />
-                  </div>
+                  
                 </div>
               </div>
             </div>
