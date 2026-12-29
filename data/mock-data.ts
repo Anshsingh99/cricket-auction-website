@@ -50,6 +50,7 @@ export const initialPlayers: Player[] = [
 
 
 
+
 export const initialTeams: Team[] = [
   {
     id: '1',
@@ -78,6 +79,14 @@ export const initialTeams: Team[] = [
     budget: 2000,
     playersBought: 0,
     players: []
+  },
+  {
+    id: '5',
+    name: 'Team Arnish',
+    budget: 2000,
+    playersBought: 0,
+    players: []
   }
-  
 ]
+
+
